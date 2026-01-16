@@ -1,0 +1,27 @@
+<div class="container1 ">
+    <div *ngIf="response" style="color: green;" class="text-center">{{response}}</div>
+    <form #product="ngForm" (ngSubmit)="submit(product)">
+        <div>
+            <label for="pid">Pid:</label>
+            <input type="text" name="pid" ngModel #pid="ngModel" required>
+
+            <div *ngIf ="pid.invalid && pid.touched" style="color:red">Pid can't be empty</div>
+        </div>
+        <div>
+            <label for="pname">Pname:</label>
+            <input type="text" name="pname" ngModel #pname="ngModel" required>
+            <div *ngIf ="pname.invalid && pname.touched" style="color:red">Pname can't be empty</div>
+        </div>
+        <div>
+            <label for="price">Price:</label>
+            <input type="number" name="price" ngModel #price="ngModel" required>
+            <div *ngIf ="price.invalid && price.touched" style="color:red">Price can't be empty</div>
+        </div>
+        <div>
+            <label for="brand">Brand:</label>
+            <input type="text" name="brand" ngModel #brand="ngModel" required>
+            <div *ngIf ="brand.invalid && brand.touched" style="color:red">Brand name can't be empty</div>
+        </div>
+        <button type="submit" class="btn btn-success" [disabled]="product.invalid">Add Product</button>
+    </form>
+</div>

@@ -1,0 +1,22 @@
+<div class="container">
+    <table class="table">
+        <thead>
+            
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Price</th>
+                    <th>Brand</th>
+                </tr>
+            
+        </thead>
+        <tbody>
+            <tr *ngFor="let a of products">
+                <td> {{a.pid}} </td>
+                <td> {{a.pname}} </td>
+                <td> {{a.price}} </td>
+                <td> {{a.brand}} </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

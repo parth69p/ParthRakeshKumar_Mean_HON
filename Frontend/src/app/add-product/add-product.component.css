@@ -1,0 +1,17 @@
+input{
+    width: 100%;
+    border-radius: 3px;
+    /* border: none; */
+}
+.container1{
+    height: 100%;
+    /* border:2px black solid; */
+    padding: 15px;
+    gap:20px;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* width: 100%; */
+}
+div{
+    margin: 15px;
+}
